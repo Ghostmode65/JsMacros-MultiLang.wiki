@@ -11,8 +11,7 @@ Community and Reloaded run Graalpy by default, in settings this can be switched 
 Graalpy comes with all its native libraries. +100mb
 
 
-## Jython
-
+## Jython (wagyourtail)
 
 Jython doesn't auto-coerce functions to consumers, so use the extra `library: consumer` <br>
 
