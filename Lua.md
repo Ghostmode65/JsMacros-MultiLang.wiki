@@ -17,26 +17,26 @@ In Lua you can't normally communicate between 2 running scripts, and attempting 
 `JavaWrapper:toFloat()` <br>
 `JavaWrapper:toInteger()` <br>
 `JavaWrapper:toLong()` <br>
-`JavaWrapper:unicode(symbol or code)` ua 5.2 does not support utf8 Unicode 
+`JavaWrapper:unicode(symbol or code)` Lua 5.2 does not support utf8 Unicode 
 
 `Javawrapper:pcall()` and `Javawrapper:xpcall()` to pass down error object. <br>
 - `.result` returns a table, this is where anything returned will be. Example: `table.unpack(response.result)` or `response.result[1]` <br>
 - `.error` return a error helper with | `.file` | `.getString` | `.line` <br>
 
 `JavaWrapper:list(<class>):`, returns methods/fields as a table, <br>
-- `methods(getDeclared <boolean>)`
-- `fields(getDeclared <boolean>)`
+- `methods(getDeclared <boolean>)` <br>
+- `fields(getDeclared <boolean>)` <br>
 
 ### GlobalContext
 
-`GlobalContext:release()` 
-`GlobalContext:destroyPool(<name>)`
-`GlobalContext:getPool()` returns global pool name
-`GlobalContext:isGlobal()`
+`GlobalContext:release()`  <br>
+`GlobalContext:destroyPool(<name>)` <br>
+`GlobalContext:getPool()` returns global pool name <br>
+`GlobalContext:isGlobal()` <br>
 - `GlobalContext:loadscript(script str , name)` load a script into a existing or new pool, similar function to `loadscript()`
-- Force a script into a global pool with `--@gobal-force` on line 1.
+- Force a script into a global pool with `--@gobal-force` on line 1. <br>
 
-When `GlobalContext:release()` is used in a script, it doesn't have to be at the last line. It will turn all its global variables into local variables and split off from the pool. Globals in the pool still remain. 
+When `GlobalContext:release()` is used in a script, it doesn't have to be at the last line. It will turn all its global variables into local variables and split off from the pool. Globals in the pool still remain.  <br>
 
 
 ### luava
@@ -46,6 +46,6 @@ Run luava instances while using LuaJ.
 `JavaWrapper:luava(JIT, async) returns luavaHelper` <br>
 `luavaHelper:execute(string or file)`  <br>
 - Globals, functions, modules, and compiled-code caches persist between executions. <br>
-- When async is non in enabled it can return values, else nil. <br>
+- When async is not enabled it can return values, else nil. <br>
 `luavaHelper:close()` <br>
 `luavaHelper:isClosed()` <br>
