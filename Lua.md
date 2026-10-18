@@ -11,7 +11,7 @@ In Lua you can't normally communicate between 2 running scripts, and attempting 
 
 ## Methods
 
-### JavaWrapper:
+### JavaWrapper
 
 `JavaWrapper:toDouble()` <br>
 `JavaWrapper:toFloat()` <br>
