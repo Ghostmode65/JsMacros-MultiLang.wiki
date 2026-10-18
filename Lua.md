@@ -1,8 +1,8 @@
 All libraries provided by JsMacros need a : rather than a . because of how methods of classes are accessed in lua. ie. Chat:log("test")
 
 ## Settings <br>
-In settings you can enable Luava on versions running Java 21 and up <br>
-luava JIT has less supported error handling, scripts can leak and can't be killed, jsmacros likely can't stop the script even if forcibly closed. Huge Speed increase for non java calls.
+In settings you can enable Luava on versions running Java 21+ <br>
+luava JIT has less supported error handling, scripts can leak and can't be killed, jsmacros likely can't stop the script even if forcibly closed. Huge speed increase for non java calls.
 
 
 splitGlobalContext (Requires `useGlobalContext` to also be enabled) <br>
