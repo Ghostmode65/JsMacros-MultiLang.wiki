@@ -1,4 +1,4 @@
-
+All libraries provided by JsMacros need a : rather than a . because of how methods of classes are accessed in lua. ie. Chat:log("test")
 
 ## Settings <br>
 In settings you can enable Luava on versions running Java 21 and up <br>
