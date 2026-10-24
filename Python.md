@@ -1,5 +1,5 @@
 ## Graalvm
-Download a [Graalvm](https://github.com/graalvm/graalvm-ce-builds/releases/) release. Extract the folder and have minecraft runs `jvm/bin/java`. <br>
+Download a [Graalvm](https://github.com/graalvm/graalvm-ce-builds/releases/) release. Extract the folder and have minecraft run `jvm/bin/java`. <br>
 Prism launcher -> Settings -> Java -> Java Executable , Use browse and just click on java in `jvm/bin/`.
 
 
