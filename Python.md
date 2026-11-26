@@ -9,25 +9,3 @@ Community and Reloaded run Graalpy by default, in settings this can be switched 
 
 ## Graalpy
 Graalpy comes with all its native libraries. +100mb
-
-
-## Jython (wagyourtail)
-
-Jython doesn't auto-coerce functions to consumers, so use the extra `library: consumer` <br>
-
-### Methods <br>
-`toConsumer(function)` <br>
-Example: `consumer.toConsumer(func)`<br>
-<br>
-`toBiConsumer(function)` <br>
-Example: `consumer.toBiConsumer(func)` <br>
-
-
-consumers aren't automatically created from py functions so use: <br>
-```
-from java.util.function import Consumer
-
-class jc(Consumer):
-    def __init__(self, fn):
-        self.accept=fn
-same thing for BiConsumers basically.```
